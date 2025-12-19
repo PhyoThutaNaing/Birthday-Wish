@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Ma Ma Hnin 🎉</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #ffe6ff, #ffd6d6, #fff7e6);
+      color: #333;
+      min-height: 100vh;
+    }
+
+    .confetti {
+      position: fixed;
+      pointer-events: none;
+      inset: 0;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .container {
+      max-width: 500px;          /* good width for phones */
+      margin: 0 auto;
+      padding: 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    /* PART 1: Birthday wish */
+    .hero {
+      text-align: center;
+      padding: 22px 14px;
+    }
+
+    .hero h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .hero h2 {
+      font-size: 1.05rem;
+      font-weight: 400;
+      opacity: 0.8;
+      margin-bottom: 8px;
+    }
+
+    .hero .tagline {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin-bottom: 14px;
+    }
+
+    .message {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .highlight {
+      font-weight: 600;
+      color: #e65a8b;
+    }
+
+    /* PART 2: Photos one by one (like posts) */
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .photo-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+      padding: 8px 0 4px;
+    }
+
+    /* 🎯 Smaller, centered photos */
+    .photo-card img {
+      width: 80%;              /* not full width */
+      max-width: 260px;        /* limit size */
+      height: auto;
+      display: block;
+      margin: 6px auto 0;      /* center */
+      border-radius: 14px;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.02);
+    }
+
+    .photo-caption {
+      padding: 6px 10px 10px;
+      font-size: 0.9rem;
+      opacity: 0.95;
+      text-align: center;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.78rem;
+      opacity: 0.7;
+      margin-top: 6px;
+      padding-bottom: 10px;
+    }
+
+    .heart {
+      color: #ff4d88;
+    }
+
+    /* Extra tweaks for very small screens */
+    @media (max-width: 480px) {
+      .container {
+        padding: 12px 10px;
+      }
+
+      .card {
+        padding: 18px 14px;
+        border-radius: 18px;
+      }
+
+      .hero {
+        padding: 18px 10px;
+      }
+
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+
+      .hero h2 {
+        font-size: 0.95rem;
+      }
+
+      .hero .tagline,
+      .message,
+      .photo-caption {
+        font-size: 0.88rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Simple confetti animation -->
+  <canvas class="confetti" id="confettiCanvas"></canvas>
+
+  <div class="container">
+
+    <!-- PART 1: BIRTHDAY WISH -->
+    <div class="card hero">
+      <h2>Today is your special day 🎂</h2>
+      <h1>Happy Birthday, Ma Ma Hnin! 😍🎉</h1>
+      <p class="tagline">
+        Happy Birthday ပါ မမရေ အဟီးးဟီးးဟီးး😁😁
+        <br>May your day be filled with love, laughter, and all the things that make you smile.
+      </p>
+      <p class="message">
+        Dear <span class="highlight">Ma Ma Hnin</span>,<br><br>
+        On this special day, I want to remind you how important you are to me. You came into my life as a friend, but now you feel like family. Thank you for the laughter, the support, and the warm comfort you always give. May this year bring you happiness, peace, success, and moments that make your heart glow.
+        I hope every dream you carry becomes real step by step. I am always cheering for you, today and every day.💖 <br><br>
+        ရည်မှန်းချက်တွေပြည့်ပါစေ။ 
+        အိမ်မက်တွေအမှန်တကယ်ဖြစ်လာပါစေ။ အမြဲတမ်းပြုံးနေပါ။<br><br>
+        With lots of love,<br>
+        <span class="highlight">သူငယ်ချင်းများ<br>6th.December.2025</span>
+      </p>
+    </div>
+
+    <!-- PART 2: 5 PHOTOS WITH DESCRIPTIONS -->
+    <div class="card">
+      <h2 style="font-size:1.25rem; margin-bottom:8px;">Our memories together 📸</h2>
+      <p class="message" style="margin-bottom:10px; text-align:center;">
+        😍မမနှင်း၏ Collections များ😍
+      </p>
+
+      <div class="gallery">
+        <!-- PHOTO 1 -->
+        <div class="photo-card">
+          <img src="1.JPG" alt="memory 1">
+          <div class="photo-caption">
+            အလန်းးးး🥰🥰
+          </div>
+        </div>
+
+        <!-- PHOTO 2 -->
+        <div class="photo-card">
+          <img src="2.JPG" alt="memory 2">
+          <div class="photo-caption">
+            ချောတယ်ဟေ့ 😙😙
+          </div>
+        </div>
+
+        <!-- PHOTO 3 -->
+        <div class="photo-card">
+          <img src="3.JPG" alt="memory 3">
+          <div class="photo-caption">
+            Slayyyyyyy........✨✨✨✨
+          </div>
+        </div>
+
+        <!-- PHOTO 4 -->
+        <div class="photo-card">
+          <img src="4.JPG" alt="memory 4">
+          <div class="photo-caption">
+            Metro ပေါ်မှာ ညောင်းနေတာထင်တယ် 😝😝
+          </div>
+        </div>
+
+        <!-- PHOTO 5 -->
+        <div class="photo-card">
+          <img src="5.JPG" alt="memory 5">
+          <div class="photo-caption">
+            ဒါလေးက ချစ်ဖို့ကောင်းနေတာ 😘😘 💖
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      Made with <span class="heart">♥</span> by သူငယ်ချင်းများ for မမနှင်း · Happy Birthday. 6th.Dec.2025 🎉
+    </div>
+  </div>
+
+  <script>
+    // Simple confetti animation
+    const canvas = document.getElementById("confettiCanvas");
+    const ctx = canvas.getContext("2d");
+    let confettis = [];
+    let W, H;
+
+    function resizeCanvas() {
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+    }
+
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    function createConfetti() {
+      const count = 120;
+      confettis = [];
+      for (let i = 0; i < count; i++) {
+        confettis.push({
+          x: Math.random() * W,
+          y: Math.random() * H - H,
+          r: Math.random() * 5 + 3,
+          d: Math.random() * count,
+          tilt: Math.random() * 10 - 10,
+          tiltAngleIncrement: Math.random() * 0.07 + 0.02,
+          tiltAngle: 0
+        });
+      }
+    }
+
+    function drawConfetti() {
+      ctx.clearRect(0, 0, W, H);
+      confettis.forEach((c, i) => {
+        ctx.beginPath();
+        ctx.lineWidth = c.r;
+        ctx.strokeStyle = ["#ff9aa2", "#ffdac1", "#e2f0cb", "#b5ead7", "#c7ceea"][i % 5];
+        ctx.moveTo(c.x + c.tilt + c.r / 3, c.y);
+        ctx.lineTo(c.x + c.tilt, c.y + c.tilt + c.r / 5);
+        ctx.stroke();
+      });
+      updateConfetti();
+    }
+
+    function updateConfetti() {
+      confettis.forEach((c, i) => {
+        c.tiltAngle += c.tiltAngleIncrement;
+        c.y += (Math.cos(c.d) + 1 + c.r / 2) * 0.6;
+        c.x += Math.sin(c.d) * 0.5;
+        c.tilt = Math.sin(c.tiltAngle - i / 3) * 10;
+
+        if (c.y > H) {
+          c.y = -10;
+          c.x = Math.random() * W;
+        }
+      });
+    }
+
+    function loop() {
+      drawConfetti();
+      requestAnimationFrame(loop);
+    }
+
+    createConfetti();
+    loop();
+  </script>
+</body>
+</html>
